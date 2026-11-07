@@ -25,6 +25,11 @@ To develop a system that schedules prenatal visits and lists mothers with upcomi
 **Main CRUD resources (minimum):** Mothers, Visits, Barangays  
 **Key feature beyond CRUD:** Visit schedule generated from the pregnancy stage, with due-this-week and missed-visit lists
 
+## Who can do what
+
+Barangay health workers register mothers and record visits in their own barangay only. The midwife sees all mothers,
+edits their pregnancy details and marks missed visits. A visit date cannot be recorded in the future.
+
 ---
 
 ## Requirements for every IT304 system
