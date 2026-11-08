@@ -4,7 +4,7 @@
 
 # Developer: Jelai Fabre (BSIT-3D)
 
-# The problem in my own words
+# Problem Statement
 
 Pregnant women have to visit the health center in person just to schedule their prenatal checkups because there is no online appointment system. This can be tiring and inconvenient, especially for mothers who live far away or have difficulty traveling. InaCare will provide an easier way to schedule prenatal appointments online and help health workers manage mother's records, monitor upcoming checkups, and identify missed appointments.
 
