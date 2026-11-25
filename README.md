@@ -2,24 +2,26 @@
 
 **Developer:**  Jelai Fabre (BSIT-3D)
 
+---  
+
 ### The problem in my own words
 
 Pregnant mothers no longer need to visit the health center just to schedule an appointment and wait for an available midwife. InaCare provides an online appointment system for every barangay, allowing mothers to book their prenatal checkups through their respective barangays. They can choose their preferred appointment date, time, and midwife based on the available schedule of their barangay health center. BHWs and midwives can manage and confirm appointments, while mothers receive confirmation of their scheduled checkups.
 
 ### Roles
 
-| Role |	What they can do |
-| --- | --- | 
-Pregnant Mother	Register an account, manage personal information, choose an available appointment date and time, select a midwife, book appointments, and view appointment confirmations.
-Barangay Health Worker (BHW)	Register pregnant mothers, manage mother records, view appointments, and record prenatal visits within their assigned barangay.
-Midwife	View registered mothers, manage appointment schedules, confirm appointments, update pregnancy details, record prenatal visits, and mark missed appointments.
-Administrator	Manage user accounts, barangay information, BHW accounts, and midwife accounts.
+| Role | What they can do |
+|---|---| 
+| Pregnant Mother |	Register an account, manage personal information, choose an available appointment date and time, select a midwife, book appointments, and view appointment confirmations. |
+| Barangay Health Worker (BHW) | Register pregnant mothers, manage mother records, view appointments, and record prenatal visits within their assigned barangay. |
+| Midwife | View registered mothers, manage appointment schedules, confirm appointments, update pregnancy details, record prenatal visits, and mark missed appointments. |  
+| Administrator	Manage user accounts, barangay information, BHW accounts, and midwife accounts. |
 
 ### Resources (My Database Tables)
 
 | Resource | Fields |
-| --- | --- |
-Users	user_id, full_name, username, password, role, barangay_id
+|---|---|
+| Users |	'user_id' , 'full_name' , 'username' , 'password' , 'role' , 'barangay_id' |
 Barangays	barangay_id, barangay_name
 Mothers	mother_id, user_id, full_name, age, address, barangay_id, contact_number, expected_delivery_date
 Midwives	midwife_id, user_id, full_name, barangay_id
