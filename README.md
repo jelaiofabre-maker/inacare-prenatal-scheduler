@@ -15,18 +15,18 @@ Pregnant mothers no longer need to visit the health center just to schedule an a
 | Pregnant Mother |	Register an account, manage personal information, choose an available appointment date and time, select a midwife, book appointments, and view appointment confirmations. |
 | Barangay Health Worker (BHW) | Register pregnant mothers, manage mother records, view appointments, and record prenatal visits within their assigned barangay. |
 | Midwife | View registered mothers, manage appointment schedules, confirm appointments, update pregnancy details, record prenatal visits, and mark missed appointments. |  
-| Administrator	Manage user accounts, barangay information, BHW accounts, and midwife accounts. |
+| Administrator | Manage user accounts, barangay information, BHW accounts, and midwife accounts. |
 
 ### Resources (My Database Tables)
 
 | Resource | Fields |
 |---|---|
 | Users |	'user_id' , 'full_name' , 'username' , 'password' , 'role' , 'barangay_id' |
-Barangays	barangay_id, barangay_name
-Mothers	mother_id, user_id, full_name, age, address, barangay_id, contact_number, expected_delivery_date
-Midwives	midwife_id, user_id, full_name, barangay_id
-Appointments	appointment_id, mother_id, midwife_id, barangay_id, appointment_date, appointment_time, status
-Visits	visit_id, mother_id, appointment_id, visit_date, weight, blood_pressure, remarks, status
+| Barangays | 'barangay_id' , 'barangay_name' |
+| Mothers |	'mother_id' , 'user_id' , 'full_name' , 'age' , 'address' , 'barangay_id' , 'contact_number' , 'expected_delivery_date' |
+| Midwives |	'midwife_id' , 'user_id' , 'full_name' , 'barangay_id' |
+| Appointments |	'appointment_id' , 'mother_id' , 'midwife_id' , 'barangay_id' , 'appointment_date' , 'appointment_time' , 'status' |
+| Visits |	'visit_id' , 'mother_id' , 'appointment_id' , 'visit_date' , 'weight' , 'blood_pressure' , remarks' , 'status' |
 
 ### Key feature
 
