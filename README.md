@@ -1,38 +1,47 @@
-# InaCare: Prenatal Checkup Scheduler
+## My System: InaCare: Prenatal Checkup Scheduler
 
-# My system: InaCare: Prenatal Checkup Scheduler
+**Developer:**  Jelai Fabre (BSIT-3D)
 
-# Developer: Jelai Fabre (BSIT-3D)
+### The problem in my own words
 
-# Problem Statement
+Pregnant mothers no longer need to visit the health center just to schedule an appointment and wait for an available midwife. InaCare provides an online appointment system for every barangay, allowing mothers to book their prenatal checkups through their respective barangays. They can choose their preferred appointment date, time, and midwife based on the available schedule of their barangay health center. BHWs and midwives can manage and confirm appointments, while mothers receive confirmation of their scheduled checkups.
 
-Pregnant women have to visit the health center in person just to schedule their prenatal checkups because there is no online appointment system. This can be tiring and inconvenient, especially for mothers who live far away or have difficulty traveling. InaCare will provide an easier way to schedule prenatal appointments online and help health workers manage mother's records, monitor upcoming checkups, and identify missed appointments.
+### Roles
 
-# Roles
+| Role |	What they can do |
+| --- | --- | 
+Pregnant Mother	Register an account, manage personal information, choose an available appointment date and time, select a midwife, book appointments, and view appointment confirmations.
+Barangay Health Worker (BHW)	Register pregnant mothers, manage mother records, view appointments, and record prenatal visits within their assigned barangay.
+Midwife	View registered mothers, manage appointment schedules, confirm appointments, update pregnancy details, record prenatal visits, and mark missed appointments.
+Administrator	Manage user accounts, barangay information, BHW accounts, and midwife accounts.
 
-# Role What they can do
-Barangay Health Worker	Register pregnant mothers, manage mother records, and record prenatal visits in their assigned barangay only.
-Midwife	View all registered mothers, update pregnancy details, manage visit schedules, and mark missed visits.
+### Resources (My Database Tables)
 
-# Resources (my database tables)
-
-Resource	Fields
-Mothers	mother_id, full_name, age, address, barangay_id, contact_number, expected_delivery_date
-Visits	visit_id, mother_id, visit_date, weight, blood_pressure, remarks, status
+| Resource | Fields |
+| --- | --- |
+Users	user_id, full_name, username, password, role, barangay_id
 Barangays	barangay_id, barangay_name
+Mothers	mother_id, user_id, full_name, age, address, barangay_id, contact_number, expected_delivery_date
+Midwives	midwife_id, user_id, full_name, barangay_id
+Appointments	appointment_id, mother_id, midwife_id, barangay_id, appointment_date, appointment_time, status
+Visits	visit_id, mother_id, appointment_id, visit_date, weight, blood_pressure, remarks, status
 
-# Key feature
+### Key feature
 
-The system automatically generates prenatal visit schedules based on the mother's pregnancy stage. It also identifies mothers who are due for a checkup this week and those who have missed their appointments. PHP will validate the schedules, visit dates, and user permissions on the server to make sure the information is correct and secure.
+InaCare allows pregnant mothers to book prenatal appointments online based on the available schedules and midwives in their respective barangays. The system monitors upcoming and missed checkups and uses PHP to validate appointment availability, dates, barangay assignments, and user permissions to prevent duplicate bookings and unauthorized access.
 
-# Rules (who can do what)
+### Rules (Who Can Do What)
 
-- Barangay health workers can only register mothers and record visits within their assigned barangay.
-- The midwife can view all registered mothers and update their pregnancy information.
-- Only the midwife can mark a prenatal visit as missed.
-- The system must not allow users to record a visit with a future date.
-- Every mother must have a valid barangay record.
-- Every visit must be connected to an existing mother.
-- Users must log in before accessing the system.
-- Passwords must be securely stored using password hashing.
-- The system must check the user's role and permissions in PHP before allowing any action.
+* Pregnant mothers can only book appointments within their registered barangay.
+* Mothers can only select midwives assigned to their barangay.
+* Mothers can only choose available appointment dates and times.
+* BHWs can only manage mothers and records within their assigned barangay.
+* Midwives can manage appointment schedules and confirm appointments.
+* Only authorized midwives can mark prenatal visits as missed.
+* The system must prevent duplicate bookings for the same midwife, date, and time.
+* The system must not allow prenatal visits to be recorded with future dates.
+* Every mother must have a valid barangay record.
+* Every appointment must be connected to an existing mother and midwife.
+* Users must log in before accessing the system.
+* Passwords must be securely stored using password hashing.
+* PHP must verify user roles and permissions before allowing any action.
