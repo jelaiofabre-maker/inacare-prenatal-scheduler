@@ -6,7 +6,9 @@
 
 ### The problem in my own words
 
-Pregnant mothers no longer need to visit the health center just to schedule an appointment and wait for an available midwife. InaCare provides an online appointment system for every barangay, allowing mothers to book their prenatal checkups through their respective barangays. They can choose their preferred appointment date, time, and midwife based on the available schedule of their barangay health center. BHWs and midwives can manage and confirm appointments, while mothers receive confirmation of their scheduled checkups.
+Pregnant mothers no longer need to visit the health center just to schedule an appointment and wait for an available midwife. To make the process easier and more convenient, they can use the InaCare system to book their prenatal checkups online through their respective barangays.
+
+Through the InaCare system, pregnant mothers can choose their preferred appointment date, time, and midwife based on the available schedule of their barangay health center. The Barangay Health Worker (BHW) or midwife will also have access to the system to view, manage, and confirm appointments. Mothers will receive appointment confirmations so they know when to visit the health center and which assigned midwife will assist them.
 
 ### Roles
 
