@@ -27,6 +27,7 @@ Through the InaCare system, pregnant mothers can choose their preferred appointm
 | Barangays | 'barangay_id' , 'barangay_name' |
 | Mothers |	'mother_id' , 'user_id' , 'full_name' , 'age' , 'address' , 'barangay_id' , 'contact_number' , 'expected_delivery_date' |
 | Midwives |	'midwife_id' , 'user_id' , 'full_name' , 'barangay_id' |
+| Midwife Schedules | 'schedule_id' , 'midwife_id' , 'barangay_id' , 'schedule_date' , 'start_time' , 'end_time' , 'status' | 
 | Appointments |	'appointment_id' , 'mother_id' , 'midwife_id' , 'barangay_id' , 'appointment_date' , 'appointment_time' , 'status' |
 | Visits |	'visit_id' , 'mother_id' , 'appointment_id' , 'visit_date' , 'weight' , 'blood_pressure' , remarks' , 'status' |
 
