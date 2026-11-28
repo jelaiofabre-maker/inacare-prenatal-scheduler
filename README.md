@@ -13,11 +13,11 @@ Through the InaCare system, pregnant mothers can choose their preferred appointm
 ### Roles
 
 | Role | What they can do |
-|---|---| 
-| Pregnant Mother |	Register an account, manage personal information, choose an available appointment date and time, select a midwife, book appointments, and view appointment confirmations. |
-| Barangay Health Worker (BHW) | Register pregnant mothers, manage mother records, view appointments, and record prenatal visits within their assigned barangay. |
-| Midwife | View registered mothers, manage appointment schedules, confirm appointments, update expected delivery dates, record prenatal visits, and mark missed appointments. | 
-| Administrator | Manage user accounts, barangay information, BHW accounts, midwife accounts, and midwife schedules. |
+|---|---|
+| Pregnant Mother| 	Register an account, manage personal information, choose an available appointment date and time, select a midwife, book appointments, view appointment confirmations, and cancel their own appointments.|
+| Barangay Health Worker (BHW) |	Register pregnant mothers, manage mother records, view appointments, and record completed prenatal visits within their assigned barangay. |
+| Midwife |	View registered mothers, manage appointment schedules, confirm appointments, update expected delivery dates, record completed prenatal visits, and mark missed appointments within their assigned barangay. |
+| Administrator	| Manage user accounts, barangay information, BHW accounts, midwife accounts, and midwife schedules.
 
 ### Resources (My Database Tables)
 
@@ -53,3 +53,5 @@ InaCare allows pregnant mothers to book prenatal appointments online based on th
 * Users must log in before accessing protected system resources.
 * Passwords must be securely stored using password hashing.
 * PHP must verify user roles and permissions before allowing any action.
+* Midwives can only confirm or complete appointments assigned to them; they cannot cancel appointments.
+* Visits cannot be recorded using appointments that are already completed or cancelled.
