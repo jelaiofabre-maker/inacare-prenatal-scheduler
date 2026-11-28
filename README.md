@@ -1,6 +1,6 @@
 ## My System: InaCare: Prenatal Checkup Scheduler
 
-**Developer:**  Jelai Fabre (BSIT-3D)
+**Developer:** Jelai Fabre (BSIT-3D)
 
 ---  
 
