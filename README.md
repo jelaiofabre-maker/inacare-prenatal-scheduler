@@ -8,7 +8,7 @@
 
 Pregnant mothers no longer need to visit the health center just to schedule an appointment and wait for an available midwife. To make the process easier and more convenient, they can use the InaCare system to book their prenatal checkups online through their respective barangays.
 
-Through the InaCare system, pregnant mothers can choose their preferred appointment date, time, and midwife based on the available schedule of their barangay health center. The Barangay Health Worker (BHW) or midwife will also have access to the system to view, manage, and confirm appointments. Mothers will receive appointment confirmations so they know when to visit the health center and which assigned midwife will assist them.
+Through the InaCare system, pregnant mothers can choose their preferred appointment date, time, and midwife based on the available schedule of their barangay health center. The BHW and midwife can view appointments within their assigned barangay. Midwives can confirm and manage appointments, while mothers can cancel their own appointments. Mothers will receive appointment confirmations so they know when to visit the health center and which assigned midwife will assist them.
 
 ### Roles
 
@@ -40,13 +40,15 @@ InaCare allows pregnant mothers to book prenatal appointments online based on th
 * Pregnant mothers can only book appointments within their registered barangay.
 * Mothers can only select midwives assigned to their barangay.
 * Mothers can only choose available appointment dates and times.
+* Mothers can only view and cancel their own appointments.
 * BHWs can only manage mothers and records within their assigned barangay.
+* BHWs can record completed prenatal visits but cannot mark visits as missed.
 * Midwives can manage appointment schedules and confirm appointments.
 * Only authorized midwives can mark prenatal visits as missed.
 * The system must prevent duplicate bookings for the same midwife, date, and time.
 * The system must not allow prenatal visits to be recorded with future dates.
 * Every mother must have a valid barangay record.
 * Every appointment must be connected to an existing mother and midwife.
-* Users must log in before accessing the system.
+* Users must log in before accessing protected system resources.
 * Passwords must be securely stored using password hashing.
 * PHP must verify user roles and permissions before allowing any action.
