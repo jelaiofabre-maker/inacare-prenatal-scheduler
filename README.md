@@ -53,5 +53,5 @@ InaCare allows pregnant mothers to book prenatal appointments online based on th
 * Users must log in before accessing protected system resources.
 * Passwords must be securely stored using password hashing.
 * PHP must verify user roles and permissions before allowing any action.
-* Midwives can only confirm or complete appointments assigned to them; they cannot cancel appointments.
+* Midwives can only confirm or complete appointments assigned to them they cannot cancel appointments.
 * Visits cannot be recorded using appointments that are already completed or cancelled.
