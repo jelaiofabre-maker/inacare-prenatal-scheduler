@@ -17,7 +17,7 @@ Through the InaCare system, pregnant mothers can choose their preferred appointm
 | Pregnant Mother |	Register an account, manage personal information, choose an available appointment date and time, select a midwife, book appointments, and view appointment confirmations. |
 | Barangay Health Worker (BHW) | Register pregnant mothers, manage mother records, view appointments, and record prenatal visits within their assigned barangay. |
 | Midwife | View registered mothers, manage appointment schedules, confirm appointments, update expected delivery dates, record prenatal visits, and mark missed appointments. | 
-| Administrator | Manage user accounts, barangay information, BHW accounts, and midwife accounts. |
+| Administrator | Manage user accounts, barangay information, BHW accounts, midwife accounts, and midwife schedules. |
 
 ### Resources (My Database Tables)
 
@@ -43,7 +43,8 @@ InaCare allows pregnant mothers to book prenatal appointments online based on th
 * Mothers can only view and cancel their own appointments.
 * BHWs can only manage mothers and records within their assigned barangay.
 * BHWs can record completed prenatal visits but cannot mark visits as missed.
-* Midwives can manage appointment schedules and confirm appointments.
+* Midwives can create and update their own appointment schedules.
+* Administrators can add, update, and delete midwife schedules.
 * Only authorized midwives can mark prenatal visits as missed.
 * The system must prevent duplicate bookings for the same midwife, date, and time.
 * The system must not allow prenatal visits to be recorded with future dates.
