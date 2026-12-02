@@ -1,4 +1,5 @@
 <?php
+
 require_once '_auth.php';
 require_once '_rules.php';
 
