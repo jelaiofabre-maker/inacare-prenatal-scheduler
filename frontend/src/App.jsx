@@ -897,7 +897,7 @@ function App() {
             <strong>Care with confidence.</strong>
             <p>Supporting healthier mothers and happier families.</p>
           </div>
-          <button className="logout-btn" onClick={logout}>↪ Sign Out</button>
+          <button className="logout-btn" onClick={logout}>↪&#xFE0E; Sign Out</button>
           <small className="sidebar-version">INACARE · VERSION 1.0</small>
         </div>
       </aside>

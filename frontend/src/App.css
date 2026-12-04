@@ -1627,3 +1627,7 @@ body::-webkit-scrollbar,
     text-overflow: ellipsis;
   }
 }
+
+.logout-btn {
+  font-family: 'DM Sans', 'Segoe UI Symbol', sans-serif;
+}
