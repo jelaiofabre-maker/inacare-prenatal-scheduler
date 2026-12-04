@@ -1532,23 +1532,22 @@ body::-webkit-scrollbar,
   display: flex;
 }
 
-.topbar-logout {
+.mobile-signout {
   display: none;
 }
 
 @media (max-width: 760px) {
-  .topbar-logout {
-    display: inline-flex;
-    align-items: center;
-    margin-left: 6px;
-    padding: 8px 12px;
-    border: 1px solid rgba(255, 77, 87, 0.5);
-    border-radius: 9px;
-    background: rgba(224, 38, 47, 0.14);
+  .mobile-signout {
+    display: block;
+    width: 100%;
+    margin: 18px 0 80px;
+    padding: 12px;
+    background: transparent;
+    border: 0;
     color: #ff7a82;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 700;
-    white-space: nowrap;
+    text-align: center;
   }
 }
 

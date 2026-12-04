@@ -908,7 +908,6 @@ function App() {
               <strong>{user.full_name}</strong>
               <span>{role?.replace('_', ' ')}</span>
             </div>
-            <button className="topbar-logout" onClick={logout}>↪ Sign Out</button>
           </div>
         </header>
 
@@ -936,6 +935,7 @@ function App() {
             <span>© 2026 InaCare Prenatal Checkup Scheduler</span>
             <span>Made with ♡ for better maternal care</span>
           </footer>
+          <button className="mobile-signout" onClick={logout}>Sign Out</button>
         </div>
       </main>
 
