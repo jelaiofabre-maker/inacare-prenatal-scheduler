@@ -255,6 +255,7 @@ function App() {
   const [saving, setSaving] = useState(false)
   const [search, setSearch] = useState('')
   const [showForm, setShowForm] = useState(false)
+  const [menuOpen, setMenuOpen] = useState(false)
 
   const role = user?.role
   const isAdmin = role === 'admin'
@@ -859,7 +860,8 @@ function App() {
 
   return (
     <div className="app-shell">
-      <aside className="sidebar">
+      {menuOpen && <div className="menu-backdrop" onClick={() => setMenuOpen(false)} />}
+<aside className={`sidebar ${menuOpen ? 'open' : ''}`}>
         <div className="sidebar-brand">
           <div className="brand-mark small">✚</div>
           <div>
@@ -879,6 +881,7 @@ function App() {
                 setSearch('')
                 setError('')
                 setNotice('')
+                setMenuOpen(false)
               }}
             >
               <span className="nav-icon">{item.icon}</span>
@@ -901,6 +904,14 @@ function App() {
 
       <main className="main-area">
         <header className="topbar">
+          <button className="menu-toggle" onClick={() => setMenuOpen(true)} aria-label="Open menu">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    strokeWidth="2" strokeLinecap="round">
+    <line x1="3" y1="6" x2="21" y2="6" />
+    <line x1="3" y1="12" x2="21" y2="12" />
+    <line x1="3" y1="18" x2="21" y2="18" />
+  </svg>
+</button>
           <div className="mobile-brand">✚ Ina<span>Care</span></div>
           <div className="topbar-right">
             <div className="user-avatar">{user.full_name?.charAt(0)?.toUpperCase()}</div>
