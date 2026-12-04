@@ -1433,22 +1433,6 @@ textarea:focus { border-color: #e0262f; outline: 2px solid rgba(224, 38, 47, 0.2
   z-index: 1;
 }
 
-.login-page::before {
-  content: '';
-  position: absolute;
-  inset: -20px;
-  background:
-    linear-gradient(#0a0a1ecc, #0a0a1ecc),
-    url('/login-bg.jpg') center / cover no-repeat;
-  filter: blur(14px);
-  z-index: 0;
-}
-
-.login-page > * {
-  position: relative;
-  z-index: 1;
-}
-
 .demo-accounts {
   margin-top: 18px;
   padding: 14px;

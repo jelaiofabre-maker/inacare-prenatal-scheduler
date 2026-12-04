@@ -946,7 +946,6 @@ function App() {
             <span>© 2026 InaCare Prenatal Checkup Scheduler</span>
             <span>Made with ♡ for better maternal care</span>
           </footer>
-          <button className="mobile-signout" onClick={logout}>Sign Out</button>
         </div>
       </main>
 
