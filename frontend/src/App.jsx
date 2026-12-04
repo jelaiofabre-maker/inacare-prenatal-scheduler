@@ -908,6 +908,7 @@ function App() {
               <strong>{user.full_name}</strong>
               <span>{role?.replace('_', ' ')}</span>
             </div>
+            <button className="topbar-logout" onClick={logout}>↪ Sign Out</button>
           </div>
         </header>
 
