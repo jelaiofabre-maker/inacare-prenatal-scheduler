@@ -1533,12 +1533,6 @@ body::-webkit-scrollbar,
 }
 
 
-@media (max-width: 480px) {
-  .user-details {
-    display: none;
-  }
-}
-
 .menu-toggle,
 .menu-backdrop {
   display: none;
@@ -1617,5 +1611,35 @@ body::-webkit-scrollbar,
 
   .sidebar-bottom {
     display: block;
+  }
+}
+
+@media (max-width: 760px) {
+  .mobile-brand {
+    margin-left: 10px;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobile-brand {
+    font-size: 17px;
+  }
+
+  .topbar-right {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .user-details {
+    min-width: 0;
+    max-width: 125px;
+  }
+
+  .user-details strong,
+  .user-details span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }
