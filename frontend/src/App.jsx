@@ -13,7 +13,7 @@ async function request(path, options = {}) {
   const data = await response.json().catch(() => ({}))
 
   if (!response.ok || data.success === false) {
-  throw new Error(data.message || data.error || 'Request failed (${response.status})' )
+  throw new Error(data.message || data.error || `Request failed (${response.status})` )
 
 }
   return data
@@ -350,6 +350,7 @@ function App() {
     }
     setUser(null)
     setPage('dashboard')
+    setMenuOpen(false)
   }
 
   function openForm(section, item = null) {
@@ -459,7 +460,7 @@ function App() {
   }
 
   async function updateAppointment(id, status) {
-    if (!window.confirm('Are you sure you want to ${status} this appointment?')) return
+    if (!window.confirm(`Are you sure you want to ${status} this appointment?`)) return
 
     try {
       await put('appointments.php', {
@@ -477,7 +478,7 @@ function App() {
     if (!window.confirm('Delete this schedule?')) return
 
     try {
-      await del('midwife_schedules.php?id=${id}')
+      await del(`midwife_schedules.php?id=${id}`)
       setNotice('Schedule deleted successfully.')
       await loadData()
     } catch (err) {
@@ -926,7 +927,7 @@ function App() {
 
       <main className="main-area">
         <header className="topbar">
-          <button className="menu-toggle" onClick={() => setMenuOpen(true)} aria-label="Open menu">
+         <button className="menu-toggle" onClick={() => setMenuOpen(v => !v)} aria-label="Toggle menu"> 
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
     strokeWidth="2" strokeLinecap="round">
     <line x1="3" y1="6" x2="21" y2="6" />
