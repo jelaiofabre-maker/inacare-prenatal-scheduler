@@ -1837,3 +1837,26 @@ svg {
     touch-action: manipulation;
   }
 }
+
+/* =================================
+   MOBILE MENU - LOCK PAGE WHEN OPEN
+================================= */
+
+@media (max-width: 760px) {
+  html:has(body.menu-open),
+  body.menu-open {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  .menu-backdrop {
+    touch-action: none;
+    overscroll-behavior: contain;
+  }
+
+  .sidebar {
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+  }
+}

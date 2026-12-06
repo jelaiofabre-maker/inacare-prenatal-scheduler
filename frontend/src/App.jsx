@@ -278,6 +278,14 @@ function App() {
   const [search, setSearch] = useState('')
   const [showForm, setShowForm] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+       
+
+  useEffect(() => {                                       
+    document.body.classList.toggle('menu-open', menuOpen)
+    return () => document.body.classList.remove('menu-open')
+  }, [menuOpen])
+
+                               
 
   const role = user?.role
   const isAdmin = role === 'admin'
