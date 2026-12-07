@@ -210,15 +210,13 @@ function Login({ onLogin }) {
     <EyeIcon off={!showPassword} />
   </button>
 </div>
-        
 
           {error && <div className="alert error">{error}</div>}
 
-          <button className="primary-btn full-btn" disabled={loading}>
-            {loading ? 'Signing in...' : 'Sign In →'}
-          </button>
-        </form>
-
+  <button className="primary-btn full-btn" type="submit" disabled={loading}>
+    {loading ? 'Signing in...' : 'Sign In →'}
+  </button>
+</form>
         <p className="login-footer">
           Your health and your baby's well-being matter.
         </p>

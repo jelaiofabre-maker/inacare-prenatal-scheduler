@@ -6,13 +6,13 @@
 // Never hard-code http://localhost/... in your React code.
 
 async function request(path, options = {}) {
-  const res = await fetch('/api/${path}', {
+  const res = await fetch(`/api/${path}`, {
     credentials: 'include', 
     headers: { 'Content-Type': 'application/json' },
     ...options,
   })
   const data = await res.json().catch(() => ({}))
-  if (!res.ok) throw new Error(data.error || 'Request failed (${res.status})')
+  if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`)
   return data
 }
 

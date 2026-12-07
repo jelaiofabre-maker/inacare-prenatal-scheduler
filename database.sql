@@ -5,6 +5,11 @@
 CREATE DATABASE IF NOT EXISTS it304_local;
 USE it304_local;
 
+-- Run these once when upgrading an existing database.
+ALTER TABLE users
+  ADD COLUMN IF NOT EXISTS security_answer_1 VARCHAR(255) NULL,
+  ADD COLUMN IF NOT EXISTS security_answer_2 VARCHAR(255) NULL;
+
 SET FOREIGN_KEY_CHECKS = 0;
 
 DROP TABLE IF EXISTS visits;
@@ -29,6 +34,8 @@ CREATE TABLE users (
     full_name VARCHAR(150) NOT NULL,
     username VARCHAR(50) NOT NULL UNIQUE,
     password VARCHAR(255) NOT NULL,
+    security_answer_1 VARCHAR(255) NULL,
+    security_answer_2 VARCHAR(255) NULL,
     role ENUM('mother','bhw','midwife','admin') NOT NULL,
     barangay_id INT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
@@ -167,30 +174,42 @@ INSERT INTO barangays (barangay_id, barangay_name) VALUES
 -- This bcrypt hash is for the password "password"
 -- Use password_verify() in PHP to check passwords.
 INSERT INTO users
-(user_id, full_name, username, password, role, barangay_id)
+(user_id, full_name, username, password, security_answer_1, security_answer_2, role, barangay_id)
 VALUES
 (1, 'InaCare Administrator', 'admin',
  '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi',
+ '$2y$12$RzJs9H3/VImVucOHP6IzrOjWk.PGSzr4JdGcJ5AGrQSqI/xQ6bPqq',
+ '$2y$12$YzwUQl1ghX50w5Y4SbSu.Ofx14ebv1OvM.08o6v.Ec16Rg1Htd1vG',
  'admin', NULL),
 
 (2, 'Maria Santos', 'maria',
  '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi',
+ '$2y$12$RzJs9H3/VImVucOHP6IzrOjWk.PGSzr4JdGcJ5AGrQSqI/xQ6bPqq',
+ '$2y$12$YzwUQl1ghX50w5Y4SbSu.Ofx14ebv1OvM.08o6v.Ec16Rg1Htd1vG',
  'mother', 1),
 
 (3, 'Ana Reyes', 'ana',
  '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi',
+ '$2y$12$RzJs9H3/VImVucOHP6IzrOjWk.PGSzr4JdGcJ5AGrQSqI/xQ6bPqq',
+ '$2y$12$YzwUQl1ghX50w5Y4SbSu.Ofx14ebv1OvM.08o6v.Ec16Rg1Htd1vG',
  'mother', 1),
 
 (4, 'Midwife Teresa', 'midwife1',
  '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi',
+ '$2y$12$RzJs9H3/VImVucOHP6IzrOjWk.PGSzr4JdGcJ5AGrQSqI/xQ6bPqq',
+ '$2y$12$YzwUQl1ghX50w5Y4SbSu.Ofx14ebv1OvM.08o6v.Ec16Rg1Htd1vG',
  'midwife', 1),
 
 (5, 'BHW Linda', 'bhw1',
  '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi',
+ '$2y$12$RzJs9H3/VImVucOHP6IzrOjWk.PGSzr4JdGcJ5AGrQSqI/xQ6bPqq',
+ '$2y$12$YzwUQl1ghX50w5Y4SbSu.Ofx14ebv1OvM.08o6v.Ec16Rg1Htd1vG',
  'bhw', 1),
 
 (6, 'Midwife Rosa', 'midwife2',
  '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi',
+ '$2y$12$RzJs9H3/VImVucOHP6IzrOjWk.PGSzr4JdGcJ5AGrQSqI/xQ6bPqq',
+ '$2y$12$YzwUQl1ghX50w5Y4SbSu.Ofx14ebv1OvM.08o6v.Ec16Rg1Htd1vG',
  'midwife', 2);
 
 -- Mothers
