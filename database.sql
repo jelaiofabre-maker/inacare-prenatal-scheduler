@@ -2,14 +2,6 @@
 -- Database for Activity #3
 -- Database name: it304_local
 
-CREATE DATABASE IF NOT EXISTS it304_local;
-USE it304_local;
-
--- Run these once when upgrading an existing database.
-ALTER TABLE users
-  ADD COLUMN IF NOT EXISTS security_answer_1 VARCHAR(255) NULL,
-  ADD COLUMN IF NOT EXISTS security_answer_2 VARCHAR(255) NULL;
-
 SET FOREIGN_KEY_CHECKS = 0;
 
 DROP TABLE IF EXISTS visits;
